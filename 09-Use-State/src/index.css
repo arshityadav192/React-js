@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1{
+  background-color: aquamarine;
+  padding: 20px 80px;
+  margin: 10px;
+  font-size: 100px;
+  width: fit-content;
+
+  
+}
+
+button{
+  margin: 10px;
+  padding: 10px;
+  background-color:cadetblue;
+  border: hidden;
+  border-radius: 10px;
+  color: wheat;
+}
